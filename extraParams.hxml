@@ -1,0 +1,5 @@
+-D test
+-D reflaxe.test
+--macro testcompiler.CompilerInit.Start()
+-cp src
+-cp std

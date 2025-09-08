@@ -1,0 +1,18 @@
+# Haxe build output
+out/
+*.test
+
+# Node modules
+node_modules/
+
+# Haxe cache
+.haxelib/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.iml

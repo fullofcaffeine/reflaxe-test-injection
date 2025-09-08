@@ -1,0 +1,9 @@
+-cp .
+-cp src
+-cp std
+-lib reflaxe
+-main Main
+-D test-output=out
+--macro testcompiler.CompilerInit.Start()
+# The compilation will fail when trying to use inline + injection
+# This demonstrates the issue
